@@ -1,0 +1,7 @@
+[run]
+branch = True
+source = src/autotestai_playground
+
+[report]
+show_missing = True
+precision = 2

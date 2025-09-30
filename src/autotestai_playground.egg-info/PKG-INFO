@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: autotestai-playground
+Version: 0.1.0
+Summary: Tiny playground to learn pytest, coverage, Hypothesis, Allure, and mutmut together.
+Author: Your Name
+Requires-Python: >=3.9
+Requires-Dist: pytest>=8.0
+Requires-Dist: pytest-cov>=4.1
+Requires-Dist: hypothesis>=6.0
+Requires-Dist: allure-pytest>=2.13.5
+Requires-Dist: coverage>=7.6
+Requires-Dist: mutmut>=2.4.4
+Requires-Dist: numpy>=1.24

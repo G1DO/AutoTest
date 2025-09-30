@@ -1,0 +1,4 @@
+test_file,failures,passes,avg_duration_ms
+tests/test_account_unit.py,1,9,15
+tests/test_account_property.py,0,5,120
+tests/test_integration.py,0,5,10
